@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-11-30T03:10:14.417Z",
+  "collectedAt": "2026-12-01T10:26:58.458Z",
   "mode": "github-actions-rss-rules",
   "aiEnabled": false,
   "aiProvider": "openai",
@@ -8,7 +8,7 @@
   "aiKeyMissingMessage": "AI_PROVIDER=openai is selected, but OPENAI_API_KEY is not registered. Collection continued with rule-based analysis.",
   "openAiModel": null,
   "claudeModel": null,
-  "count": 225,
+  "count": 231,
   "sources": [
     {
       "id": "eu-ivdr",
@@ -72,6 +72,10 @@
     {
       "source": "ai",
       "message": "AI_PROVIDER=openai is selected, but OPENAI_API_KEY is not registered. Collection continued with rule-based analysis."
+    },
+    {
+      "source": "eu-ivdr",
+      "message": "eu-ivdr failed: 429 Too Many Requests"
     }
   ],
   "items": [
@@ -168,6 +172,121 @@
       "analysisMode": "rules"
     },
     {
+      "id": "us-fda:100262",
+      "title": "Pressure Injectable Arrowg+ard Blue Advance One-Lumen JACC with 80 cm Hydrophilic-Coated Nitinol Guidewire, REF: JRT-43541-HPHNM; Pressure Injectable Arrowg+ard Blue Advance Three-Lumen JACC with 80 cm Hydrophilic-Coated Nitinol Guidewire, REF: JRT-43563-HPHNM; Pressure Injectable Arrowg+ard Blue Advance Two-Lumen JACC with 80 cm Hydrophilic-Coated Nitinol Guidewire, REF: JRT-43552-HPHNM",
+      "sourceId": "us-fda",
+      "source": "FDA",
+      "authority": "U.S. Food and Drug Administration",
+      "region": "US",
+      "country": "US",
+      "type": "Guidance",
+      "date": "2026-11-05",
+      "link": "https://www.fda.gov/medical-devices/medical-device-recalls",
+      "summary": "FDA의 의료기기 규제 업데이트입니다. 자사 제품군과 업무 프로세스에 직접 적용되는 요구사항이 있는지 확인하세요.",
+      "rawSummary": "Intravascular, peripheral, central catheters and guidewires have hydrophilic coated spring wire guide components with coating that may swell inconsistently when hydrated with saline leading to coating clumping and potential for detachment, which may lead to particle release into the blood stream, which may result in inflammation, thrombosis, ischemia, tissue injury, stroke, further intervention. | Firm: ARROW INTERNATIONAL, LLC | Product code: LJS | Code info: REF/UDI-DI/Lot: JRT-43541-HPHNM/10801902188646/33F26B0042; JRT-43563-HPHNM/10801902188653/33F26B0312; JRT-43552-HPHNM/10801902188387/33F24L0169, 33F26B0026, 33F26C0089, 33F26E0341",
+      "severity": "medium",
+      "read": false,
+      "action": "내용을 검토하고 자사 제품, 공급망, 등록 상태에 영향을 주는지 1차 스크리닝하세요.",
+      "impactPoints": [
+        "자사 IVD 또는 의료기기 제품군에 직접 적용되는 범위인지 확인",
+        "기술문서, PMS/PMCF, vigilance 또는 QMS 절차서 변경 필요성 검토",
+        "인증기관, 수입자, 대리인과 공유해야 하는 변경사항 선별"
+      ],
+      "analysisMode": "rules"
+    },
+    {
+      "id": "us-fda:100279",
+      "title": "PleurX Pleural Catheter Starter Kit REF: 50-7700",
+      "sourceId": "us-fda",
+      "source": "FDA",
+      "authority": "U.S. Food and Drug Administration",
+      "region": "US",
+      "country": "US",
+      "type": "Guidance",
+      "date": "2026-11-05",
+      "link": "https://www.fda.gov/medical-devices/medical-device-recalls",
+      "summary": "FDA의 의료기기 규제 업데이트입니다. 자사 제품군과 업무 프로세스에 직접 적용되는 요구사항이 있는지 확인하세요.",
+      "rawSummary": "Vacuum bottles, drainage kits, and catheter starter kits may have packaging defects compromising sterile barrier integrity. | Firm: Bard Peripheral Vascular Inc | Product code: PNG | Code info: UDI: (01)10885403231520/Lot(s): RELT3035, RELV0054",
+      "severity": "medium",
+      "read": false,
+      "action": "내용을 검토하고 자사 제품, 공급망, 등록 상태에 영향을 주는지 1차 스크리닝하세요.",
+      "impactPoints": [
+        "자사 IVD 또는 의료기기 제품군에 직접 적용되는 범위인지 확인",
+        "기술문서, PMS/PMCF, vigilance 또는 QMS 절차서 변경 필요성 검토",
+        "인증기관, 수입자, 대리인과 공유해야 하는 변경사항 선별"
+      ],
+      "analysisMode": "rules"
+    },
+    {
+      "id": "us-fda:100287",
+      "title": "ROTAFLOW Centrifugal Pump System; MCP00706053#RotaFlow Portuguese EU-Plug; Model Number: 701043298; Software Version: 1.4 (RotaFlow Power Supply Unit);",
+      "sourceId": "us-fda",
+      "source": "FDA",
+      "authority": "U.S. Food and Drug Administration",
+      "region": "US",
+      "country": "US",
+      "type": "Guidance",
+      "date": "2026-11-04",
+      "link": "https://www.fda.gov/medical-devices/medical-device-recalls",
+      "summary": "FDA의 의료기기 규제 업데이트입니다. 자사 제품군과 업무 프로세스에 직접 적용되는 요구사항이 있는지 확인하세요.",
+      "rawSummary": "An issue can cause the device to stop charging the battery after the battery operation mode has been utilized. Further investigation identified a software problem. | Firm: Maquet Cardiopulmonary Gmbh | Product code: KFM | Code info: Model Number: 701043298; UDI-DI: 4058863018713; ***All serial numbers affected***",
+      "severity": "medium",
+      "read": false,
+      "action": "내용을 검토하고 자사 제품, 공급망, 등록 상태에 영향을 주는지 1차 스크리닝하세요.",
+      "impactPoints": [
+        "자사 IVD 또는 의료기기 제품군에 직접 적용되는 범위인지 확인",
+        "기술문서, PMS/PMCF, vigilance 또는 QMS 절차서 변경 필요성 검토",
+        "인증기관, 수입자, 대리인과 공유해야 하는 변경사항 선별"
+      ],
+      "analysisMode": "rules"
+    },
+    {
+      "id": "us-fda:100283",
+      "title": "Intersurgical Smoothbore Breathing Systems, Model Numbers: 1) REF: 5183000, 22mm Smoothbore breathing system with monitoring line and exhalation valve, e 1.6m; 2) REF: 5191000, 22mm Smoothbore breathing system with monitoring line and exhalation valve, single limb, 1.8m; non-breathing valve",
+      "sourceId": "us-fda",
+      "source": "FDA",
+      "authority": "U.S. Food and Drug Administration",
+      "region": "US",
+      "country": "US",
+      "type": "Guidance",
+      "date": "2026-11-03",
+      "link": "https://www.fda.gov/medical-devices/medical-device-recalls",
+      "summary": "FDA의 의료기기 규제 업데이트입니다. 자사 제품군과 업무 프로세스에 직접 적용되는 요구사항이 있는지 확인하세요.",
+      "rawSummary": "Soft connectors may disconnect from the tube resulting in a loss of ventilation or compromised ventilation. | Firm: Pulmodyne Inc. | Product code: CBP | Code info: REF: 5183000 UDI/DI Single unit: 5030267069750; Case: 05030267154050, Lot Numbers: 32527207; REF: 5191000 UDI/DI Single unit: 5030267069866; Case: 05030267045969, Lot Numbers: 32520670, 32522190, 32522802.",
+      "severity": "medium",
+      "read": false,
+      "action": "내용을 검토하고 자사 제품, 공급망, 등록 상태에 영향을 주는지 1차 스크리닝하세요.",
+      "impactPoints": [
+        "자사 IVD 또는 의료기기 제품군에 직접 적용되는 범위인지 확인",
+        "기술문서, PMS/PMCF, vigilance 또는 QMS 절차서 변경 필요성 검토",
+        "인증기관, 수입자, 대리인과 공유해야 하는 변경사항 선별"
+      ],
+      "analysisMode": "rules"
+    },
+    {
+      "id": "us-fda:99999",
+      "title": "eNAT REF: REF: 6U073S01 and 6U074S01 UDI-DI code: 38053326009694, and 38053326009700 tube filled with non-nutritive transport medium and a flocked swab for sample collection (items 6U073S01 and 6U074S01), REF: 6U072S UDI-DI code: 38053326009687 tube filled with non-nutritive transport medium only (item 6U072S).",
+      "sourceId": "us-fda",
+      "source": "FDA",
+      "authority": "U.S. Food and Drug Administration",
+      "region": "US",
+      "country": "US",
+      "type": "Guidance",
+      "date": "2026-11-03",
+      "link": "https://www.fda.gov/medical-devices/medical-device-recalls",
+      "summary": "FDA의 의료기기 규제 업데이트입니다. 자사 제품군과 업무 프로세스에 직접 적용되는 요구사항이 있는지 확인하세요.",
+      "rawSummary": "Lack of Pre-Market Clearance. Several intended use statements in the product labeling have not been reviewed, approved/cleared by FDA. | Firm: Copan Italia Srl | Product code: QBD | Code info: REF: 6U073S01 and 6U074S01 UDI-DI code: 38053326009694, and 38053326009700 Lot Numbers: 2106443 2211172 2215581 2315284 2403732 2408629 2409778 2410421 2414859 2419949 2503345 2512451 2604125 2605194 REF: 6U072S UDI-DI code: 38053326009687 Lot Numbers: 210472401 210734100 220358100 220937400 221096000 221532900 221532200 231407100 231475200 231528500 231584000 240604900 240726900 241323400 241365400 241412100 241750600 241412101 241486000 241791400 250090300 250334600 250549200 250632100 251373900 251493000 250741900 251605500 251693400 251868500 260118600 260554100 260359700 260658700 260788800 210644100 210572300 221095700 221532201 230218800 231582900 231407101 231528501 231848600 240107400 240726901 241042200 240977901 241697300 241486001 241946800 250151600 250090301 250334601 250297100 250423700 250514900 250632101 250833300 251001600 251373901 251245200 251054101 251125500 251166600",
+      "severity": "medium",
+      "read": false,
+      "action": "내용을 검토하고 자사 제품, 공급망, 등록 상태에 영향을 주는지 1차 스크리닝하세요.",
+      "impactPoints": [
+        "자사 IVD 또는 의료기기 제품군에 직접 적용되는 범위인지 확인",
+        "기술문서, PMS/PMCF, vigilance 또는 QMS 절차서 변경 필요성 검토",
+        "인증기관, 수입자, 대리인과 공유해야 하는 변경사항 선별"
+      ],
+      "analysisMode": "rules"
+    },
+    {
       "id": "eu-ivdr:https://health.ec.europa.eu/latest-updates/new-guidance-document-mdcg-2026-6-guidance-clinical-evidence-orphan-ivds-2026-11-03_en",
       "title": "New guidance document MDCG 2026-6 on Guidance on clinical evidence for orphan IVDs",
       "sourceId": "eu-ivdr",
@@ -183,6 +302,29 @@
       "severity": "medium",
       "read": false,
       "action": "법규 원문과 적용일을 확인한 뒤 인증기관 커뮤니케이션, 기술문서 목차, 제품군별 갭 분석표를 업데이트하세요.",
+      "impactPoints": [
+        "자사 IVD 또는 의료기기 제품군에 직접 적용되는 범위인지 확인",
+        "기술문서, PMS/PMCF, vigilance 또는 QMS 절차서 변경 필요성 검토",
+        "인증기관, 수입자, 대리인과 공유해야 하는 변경사항 선별"
+      ],
+      "analysisMode": "rules"
+    },
+    {
+      "id": "us-fda:100194",
+      "title": "Generic Name: 3DIMENSIONS MAMMOGRAPHY SYSTEM; System Name (Model/Catalog Number): 1. 3Dimensions System 2D International//(3DM-SYS-INTL2D), 2. 3Dimensions System 2D International Mobile//(3DM-SYS-INTL2D-MOB), 3. 3Dimensions System 2D International No Shield//(3DM-SYS-INTL2D-NS), 4. 3Dimensions System 3D International//(3DM-SYS-INTL3D), 5. 3Dimensions System 3D International Mobile//(3DM-SYS-INTL3D-MOB), 6. 3Dimensions System 3D International No Shield/(3DM-SYS-INTL3D-NS), 7. 3Dimensions System 3D Standard/(3DM-SYS-STD), 8. 3Dimensions System 3D Standard Mobile/ (3DM-SYS-STD-MOB), 9. 3Dimensions System 3D Standard No Shield/(3DM-SYS-STD-NS); Software Version: N/A Product Description: 3Dimensions Mammography System Component: N/A",
+      "sourceId": "us-fda",
+      "source": "FDA",
+      "authority": "U.S. Food and Drug Administration",
+      "region": "US",
+      "country": "US",
+      "type": "Guidance",
+      "date": "2026-11-02",
+      "link": "https://www.fda.gov/medical-devices/medical-device-recalls",
+      "summary": "FDA의 의료기기 규제 업데이트입니다. 자사 제품군과 업무 프로세스에 직접 적용되는 요구사항이 있는지 확인하세요.",
+      "rawSummary": "The potential risk of sudden, unexpected freefall due to significant wear on the vertical lift nut of the C-Arm assembly on affected systems. | Firm: Hologic Inc | Product code: OTE | Code info: ***All currently active and in use serial numbers*** 1. System Name (Model/Catalog Number): 3Dimensions System 2D International//(3DM-SYS-INTL2D); UDI-DI: 15420045510609; 2. System Name (Model/Catalog Number): 3Dimensions System 2D International Mobile//(3DM-SYS-INTL2D-MOB); UDI-DI: 15420045510593; 3. System Name (Model/Catalog Number): 3Dimensions System 2D International No Shield//(3DM-SYS-INTL2D-NS); UDI-DI: 15420045510586; 4. System Name (Model/Catalog Number): 3Dimensions System 3D International//(3DM-SYS-INTL3D); UDI-DI: 15420045510579; 5. System Name (Model/Catalog Number): 3Dimensions System 3D International Mobile//(3DM-SYS-INTL3D-MOB); UDI-DI: 15420045510562; 6. System Name (Model/Catalog Number): 3Dimensions System 3D International No Shield/(3DM-SYS-INTL3D-NS); UDI-DI: 15420045510555; 7. System Name (Model/Catalog Number): 3Dimensions System 3D Standard/(3DM-SYS-STD); UDI-DI: 15420045510524; 8. System Name (Model/Catalog Number): 3Dimensions System 3D Standard Mobile/ (3DM-SYS-STD-MOB); UDI-DI: 15420045510531; 9. System Name (Model/Catalog Number): 3Dimensions System 3D Standard No Shield/(3DM-SYS-STD-NS); UDI-DI: 15420045510548;",
+      "severity": "medium",
+      "read": false,
+      "action": "내용을 검토하고 자사 제품, 공급망, 등록 상태에 영향을 주는지 1차 스크리닝하세요.",
       "impactPoints": [
         "자사 IVD 또는 의료기기 제품군에 직접 적용되는 범위인지 확인",
         "기술문서, PMS/PMCF, vigilance 또는 QMS 절차서 변경 필요성 검토",
