@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-01T10:26:58.458Z",
+  "collectedAt": "2026-12-02T17:16:56.216Z",
   "mode": "github-actions-rss-rules",
   "aiEnabled": false,
   "aiProvider": "openai",
@@ -72,10 +72,6 @@
     {
       "source": "ai",
       "message": "AI_PROVIDER=openai is selected, but OPENAI_API_KEY is not registered. Collection continued with rule-based analysis."
-    },
-    {
-      "source": "eu-ivdr",
-      "message": "eu-ivdr failed: 429 Too Many Requests"
     }
   ],
   "items": [
