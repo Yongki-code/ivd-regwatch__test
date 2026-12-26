@@ -1,5 +1,5 @@
 {
-  "collectedAt": "2026-12-25T02:12:26.954Z",
+  "collectedAt": "2026-12-26T02:04:03.556Z",
   "mode": "github-actions-rss-rules",
   "aiEnabled": false,
   "aiProvider": "openai",
@@ -8,7 +8,7 @@
   "aiKeyMissingMessage": "AI_PROVIDER=openai is selected, but OPENAI_API_KEY is not registered. Collection continued with rule-based analysis.",
   "openAiModel": null,
   "claudeModel": null,
-  "count": 249,
+  "count": 257,
   "sources": [
     {
       "id": "eu-ivdr",
@@ -145,6 +145,29 @@
       "analysisMode": "rules"
     },
     {
+      "id": "us-fda:100378",
+      "title": "Olympus Snare Tube & Replacement Snare Wire, utilized with Olympus Electrosurgical Snares. Model Numbers: MAJ-15, MAJ-16, MAJ-20, MAJ-24, MAJ-219.",
+      "sourceId": "us-fda",
+      "source": "FDA",
+      "authority": "U.S. Food and Drug Administration",
+      "region": "US",
+      "country": "US",
+      "type": "Guidance",
+      "date": "2026-12-02",
+      "link": "https://www.fda.gov/medical-devices/medical-device-recalls",
+      "summary": "FDA의 의료기기 규제 업데이트입니다. 자사 제품군과 업무 프로세스에 직접 적용되는 요구사항이 있는지 확인하세요.",
+      "rawSummary": "Potential for misalignment and deformation of the coil within the snare tube of reusable electrosurgical snares. This may lead to snare to becoming stuck, and an inability to open or close the snare. | Firm: Olympus Corporation of the Americas | Product code: FDI | Code info: Model Number (UDI): MAJ-15 (04953170036101), MAJ-16 (04953170036231), MAJ-20 (04953170036491), MAJ-24 (04953170036750), MAJ-219 (04953170035609). All Lot Numbers.",
+      "severity": "medium",
+      "read": false,
+      "action": "내용을 검토하고 자사 제품, 공급망, 등록 상태에 영향을 주는지 1차 스크리닝하세요.",
+      "impactPoints": [
+        "자사 IVD 또는 의료기기 제품군에 직접 적용되는 범위인지 확인",
+        "기술문서, PMS/PMCF, vigilance 또는 QMS 절차서 변경 필요성 검토",
+        "인증기관, 수입자, 대리인과 공유해야 하는 변경사항 선별"
+      ],
+      "analysisMode": "rules"
+    },
+    {
       "id": "us-fda:100436",
       "title": "Hamilton STAR Method Release Version HAM_8_0_0 installed on Hamilton Microlab STAR Liquid Handlers, a component of F1CDx and F1LCD; Model: Hamilton STAR Liquid Handler, Hamilton MicroLab STAR Liquid Handler, Hamilton MicroLab STAR 8/96 AL iSwap Liquid Handler; Component of Hamilton STAR Method Release Version is HAM_8_0_0;",
       "sourceId": "us-fda",
@@ -214,6 +237,29 @@
       "analysisMode": "rules"
     },
     {
+      "id": "us-fda:100407",
+      "title": "BPUE001 - Blueprint Software Versions 4.3.1 and 4.2.2",
+      "sourceId": "us-fda",
+      "source": "FDA",
+      "authority": "U.S. Food and Drug Administration",
+      "region": "US",
+      "country": "US",
+      "type": "Guidance",
+      "date": "2026-11-25",
+      "link": "https://www.fda.gov/medical-devices/medical-device-recalls",
+      "summary": "FDA의 의료기기 규제 업데이트입니다. 자사 제품군과 업무 프로세스에 직접 적용되는 요구사항이 있는지 확인하세요.",
+      "rawSummary": "Software bugs identified in affected versions: 1) PSI Guides generated using the reaming axis instead of drilling axis as intended. Issue may lead to elongation of surgery time or inaccurate glenoid preparation and implant positioning. 2) Pyrocarbon Humeral Heads erroneously selectable with HRS Flex procedures. Issue may lead to altered biomechanics. Both issues may ultimately lead to need for revision surgery. | Firm: Tornier S.A.S. | Product code: QHE | Code info: Software versions 4.3.1 and 4.2.2 UDI-DI 03700434023848 (Windows) 03700434023831(Mac)",
+      "severity": "medium",
+      "read": false,
+      "action": "내용을 검토하고 자사 제품, 공급망, 등록 상태에 영향을 주는지 1차 스크리닝하세요.",
+      "impactPoints": [
+        "자사 IVD 또는 의료기기 제품군에 직접 적용되는 범위인지 확인",
+        "기술문서, PMS/PMCF, vigilance 또는 QMS 절차서 변경 필요성 검토",
+        "인증기관, 수입자, 대리인과 공유해야 하는 변경사항 선별"
+      ],
+      "analysisMode": "rules"
+    },
+    {
       "id": "us-fda:100395",
       "title": "PrisMax V3 Control Unit-US, Hemodialysis Delivery System, Product Code 955701",
       "sourceId": "us-fda",
@@ -226,6 +272,52 @@
       "link": "https://www.fda.gov/medical-devices/medical-device-recalls",
       "summary": "FDA의 의료기기 규제 업데이트입니다. 자사 제품군과 업무 프로세스에 직접 적용되는 요구사항이 있는지 확인하세요.",
       "rawSummary": "Two device conditions may occur during operation and may interrupt therapy: touchscreen unresponsiveness and scale-related Call Service alarms. | Firm: VANTIVE US HEALTHCARE LLC | Product code: KDI | Code info: UDI/DI07332414125844, Serial Numbers: 107912, 107915, 108984, 105652, 107918, 108521, 108690, 108694, 108990, 108994, 108999, 104447, 104449, 108515, 108516, 108579, 108605, 108610, 108611, 107282, 108568, 108574, 108575, 108580, 108607, 108983, 108995, 108997, 105647, 107281, 107904, 107911, 108571, 108606, 108981, 108998, 109000, 104451, 105653, 107287, 107919, 107922, 108517, 108986, 104468, 105649, 107284, 107906, 107913, 108569, 108573, 108619, 108982, 104454, 104469, 104473, 107276, 107278, 108616, 104450, 104452, 105648, 107283, 107914, 108514, 108522, 108567, 108581, 108609, 108985, 105651, 107921, 108612, 108989, 104472, 104474, 108520, 108617, 108687, 108993, 104470, 107900, 107910, 107916, 108519, 105646, 107285, 108565, 108582, 108603, 108691, 108988, 104448, 104466, 104467, 104471, 105650, 107277, 108518, 108693, 108992, 108996, 107901, 107902, 108513, 108566, 108608, 108614, 108615, 108695, 108987, 104446, 104455, 107275, 107280, 108991.",
+      "severity": "medium",
+      "read": false,
+      "action": "내용을 검토하고 자사 제품, 공급망, 등록 상태에 영향을 주는지 1차 스크리닝하세요.",
+      "impactPoints": [
+        "자사 IVD 또는 의료기기 제품군에 직접 적용되는 범위인지 확인",
+        "기술문서, PMS/PMCF, vigilance 또는 QMS 절차서 변경 필요성 검토",
+        "인증기관, 수입자, 대리인과 공유해야 하는 변경사항 선별"
+      ],
+      "analysisMode": "rules"
+    },
+    {
+      "id": "us-fda:100459",
+      "title": "Generic Name: ECLIPTIS Left Atrial Appendage Exclusion System Model/Catalog Number: ECS135, ECS140, ECS145 and ECS150 Product Description: Implantable left atrial appendage clip and delivery system. Cardiac",
+      "sourceId": "us-fda",
+      "source": "FDA",
+      "authority": "U.S. Food and Drug Administration",
+      "region": "US",
+      "country": "US",
+      "type": "Guidance",
+      "date": "2026-11-24",
+      "link": "https://www.fda.gov/medical-devices/medical-device-recalls",
+      "summary": "FDA의 안전성 또는 회수 관련 업데이트입니다. 제품 식별, 영향 범위, 고객 통지 및 시정조치 필요성을 우선 확인하세요.",
+      "rawSummary": "Due to unintended clip movement or detachment | Firm: Edwards Lifesciences, LLC | Product code: PZX | Code info: Lot Code: Model No.: ECS135; UDI-DI: 00690103221206; Recalled Lot Numbers: 121357380 (exp date 6/12/2027), 121552071 (exp date 6/25/2027) Model No.: ECS140; UDI-DI: 00690103221213; Recalled Lot Numbers: 122039127 (exp date 7/29/2027), 122039128 (exp date 7/30/2027), 122039129 (exp date 8/18/2027) Model No.: ECS145; UDI-DI: 00690103221220; Recalled Lot Numbers: 122086362 (exp date 8/6/2027), 122086363 (exp date 8/18/2027) Model No.: ECS150; UDI-DI: 00690103221237; Recalled Lot Numbers: 121852949 (exp date 7/16/2027), 121869235 (exp date 7/22/2027)",
+      "severity": "high",
+      "read": false,
+      "action": "즉시 영향 평가를 열고 제품 식별, 고객 통지, 시정조치, SOP 및 책임자별 액션 항목을 확인하세요.",
+      "impactPoints": [
+        "자사 IVD 또는 의료기기 제품군에 직접 적용되는 범위인지 확인",
+        "기술문서, PMS/PMCF, vigilance 또는 QMS 절차서 변경 필요성 검토",
+        "인증기관, 수입자, 대리인과 공유해야 하는 변경사항 선별"
+      ],
+      "analysisMode": "rules"
+    },
+    {
+      "id": "us-fda:100381",
+      "title": "DSubdNE corkscrew 1.2m wire 4x6 colors 24pcs & PC Variants shipped: TE/S50715-001-C - A011237 (incl. Protection Cap) TE/S50715-001 - A011240 (excl. Protection Cap) Variant that should have been shipped: TE/S50715-001-C - A018123 (incl. Protection Cap) TE/S50715-001 - A018107 (excl. Protection Cap)",
+      "sourceId": "us-fda",
+      "source": "FDA",
+      "authority": "U.S. Food and Drug Administration",
+      "region": "US",
+      "country": "US",
+      "type": "Guidance",
+      "date": "2026-11-24",
+      "link": "https://www.fda.gov/medical-devices/medical-device-recalls",
+      "summary": "FDA의 의료기기 규제 업데이트입니다. 자사 제품군과 업무 프로세스에 직접 적용되는 요구사항이 있는지 확인하세요.",
+      "rawSummary": "Incorrect product with CE-marked labeling was shipped to USA instead of the 510(k) variants. Incorrect product has different IFUs than the 510(k) cleared product. | Firm: Technomed Europe | Product code: IKT | Code info: A011237 UDI-DI 08718375867556 / 08718375867549 063285 103560 103615 103745 103746 104130 104136 104145 104972 105565 105649 105655 105756 105848 105978 105992 106389 106443 106496 106667 106685 106973 106989 106172 Product Ref: A011240 UDI-DI 08718375863442 / 08718375861547 063231 103591 103771 105741 105984 105993 A018123 UDI-DI 08720791375256 / 08720791375263 A018107 UDI-DI 08720791375232 / 08720791375249",
       "severity": "medium",
       "read": false,
       "action": "내용을 검토하고 자사 제품, 공급망, 등록 상태에 영향을 주는지 1차 스크리닝하세요.",
@@ -260,6 +352,29 @@
       "analysisMode": "rules"
     },
     {
+      "id": "us-fda:100374",
+      "title": "icumedical portex Tracheal Tube REF and Product Description: 100/127/025 TRACHEAL TUBE,UNCUFFED 2.5MM MURPHY EYE ORAL/NASAL 10/CA 100/127/030 TRACHEAL TUBE,UNCUFFED 3.0MM MURPHY EYE ORAL/NASAL 10/CA 100/127/035 TRACHEAL TUBE,UNCUFFED 3.5MM MURPHY EYE ORAL/NASAL 10/CA 100/132/030 TRACHEAL TUBE POLAR CLEAR NORTH ORAL UNCUFFED 3.0MM + 10/BX 100/132/030JS TRACHEAL TUBE POLAR CLEAR NORTH ORAL UNCUFFED 3.0MM + 10/BX 1/PCE (Sample) 100/132/030JP TRACHEAL TUBE POLAR CLEAR NORTH ORAL UNCUFFED 3.0MM + 10/BX 1/PCE 100/132/035 TRACHEAL TUBE POLAR CLEAR NORTH ORAL UNCUFFED 3.5MM + 10/BX 100/132/035JS TRACHEAL TUBE POLAR CLEAR NORTH ORAL UNCUFFED 3.5MM + 10/BX 1/PCE (Sample) 100/132/035JP TRACHEAL TUBE POLAR CLEAR NORTH ORAL UNCUFFED 3.5MM + 10/BX 10/BX 100/134/030 TRACHEAL TUBE POLAR CLEAR SOUTH ORAL UNCUFFED 3.0MM 10/BX 100/134/030JS ENDO PDT UNCF ORAL 3.0MM + 10/BX 1/PCE (Sample) 100/134/030JP ENDO PDT UNCF ORAL 3.0MM + 10/BX 10/BX 100/134/035 TRACHEAL TUBE POLAR CLEAR SOUTH ORAL UNCUFFED 3.5MM 10/BX 100/134/035JS ENDO PDT UNCF ORAL 3.5MM + 10/BX 1/PCE (Sample) 100/134/035JP ENDO PDT UNCF ORAL 3.5MM + 10/BX 10/BX For Endotracheal tube (ETT) devices, AS10029348-001 Portex tracheal tubes are intended for oral and/or nasal intubation for airway management.",
+      "sourceId": "us-fda",
+      "source": "FDA",
+      "authority": "U.S. Food and Drug Administration",
+      "region": "US",
+      "country": "US",
+      "type": "Guidance",
+      "date": "2026-11-20",
+      "link": "https://www.fda.gov/medical-devices/medical-device-recalls",
+      "summary": "FDA의 의료기기 규제 업데이트입니다. 자사 제품군과 업무 프로세스에 직접 적용되는 요구사항이 있는지 확인하세요.",
+      "rawSummary": "Endotracheal tubes were manufactured with resin that has variability in the percentage of plasticizer, potentially contributing to a softer material which may lead to a delay in intubation or may result in inadequate ventilation and unscheduled tube replacement. | Firm: ICU Medical, Inc. | Product code: BTR | Code info: 100/127/025 TRACHEAL TUBE,UNCUFFED 2.5MM MURPHY EYE ORAL/NASAL 10/CA UDI-DI code: 15019315019807 Lot Numbers: 4198085 6031543 4241703 6055170 4262334 6066750 4326704 6084253 4351776 6103566 4380607 6103566-LSM 4416396 6121859-LSM 4445291 6127940-LSM 4446994 6141478-LSM 4445291-LSM 6153573 100/127/030 TRACHEAL TUBE,UNCUFFED 3.0MM MURPHY EYE ORAL/NASAL 10/CA UDI-DI code: 15019315019814 Lot Numbers: 4225686 4308456 4412423 4465579 6051961 6075060 6127941-LSM 100/127/035 TRACHEAL TUBE,UNCUFFED 3.5MM MURPHY EYE ORAL/NASAL 10/CA UDI-DI code: 15019315019821 Lot Numbers: 4228833 6121860-LSM1 4347866 6121860-LSM3 4356229 6128693 4380608 6010610 6010610-LSM1 6081413 6111438-LSM 6121860 6121860-LSM 100/134/030 TRACHEAL TUBE POLAR CLEAR SOUTH ORAL UNCUFFED 3.0MM 10/BX UDI-Di code: 15019315020551 Lot Numbers: 4347876 4465632 6010621 6027754 6060109 100/134/035 TRACHEAL TUBE POLAR CLEAR SOUTH ORAL UNCUFFED 3.5MM 10/BX UDI-DI code: 15019315020568 Lot Numbers: 4277423 4302285 4361603 6001232 6001232-LSM 6001232-LSM1",
+      "severity": "medium",
+      "read": false,
+      "action": "내용을 검토하고 자사 제품, 공급망, 등록 상태에 영향을 주는지 1차 스크리닝하세요.",
+      "impactPoints": [
+        "자사 IVD 또는 의료기기 제품군에 직접 적용되는 범위인지 확인",
+        "기술문서, PMS/PMCF, vigilance 또는 QMS 절차서 변경 필요성 검토",
+        "인증기관, 수입자, 대리인과 공유해야 하는 변경사항 선별"
+      ],
+      "analysisMode": "rules"
+    },
+    {
       "id": "us-fda:100361",
       "title": "Dornier Urological Guide Wire (Slip), Model Numbers: ALL models: SLIP3815SS, SLIP3815S, SLIP3815AS, SLIP3815A, SLIP3515SS, SLIP3515S, SLIP3515AS, SLIP3515A, SLIP2515SS, SLIP2515S, SLIP2515AS, SLIP2515A",
       "sourceId": "us-fda",
@@ -283,6 +398,52 @@
       "analysisMode": "rules"
     },
     {
+      "id": "us-fda:100285",
+      "title": "Generic Name: Spectra Optia Apheresis System Generic Name: Spectra Optia Model/Catalog Number: 61000 Software Version: 12.1 Product Description: Separator, Automated, Blood Cell And Plasma, Therapeutic Component: N/A",
+      "sourceId": "us-fda",
+      "source": "FDA",
+      "authority": "U.S. Food and Drug Administration",
+      "region": "US",
+      "country": "US",
+      "type": "Guidance",
+      "date": "2026-11-19",
+      "link": "https://www.fda.gov/medical-devices/medical-device-recalls",
+      "summary": "FDA의 의료기기 규제 업데이트입니다. 자사 제품군과 업무 프로세스에 직접 적용되는 요구사항이 있는지 확인하세요.",
+      "rawSummary": "Under situations were a patient has dark plasma associated with an underlying disease state, centrifugal system may experience recurring system related alarms that cannot be cleared. | Firm: Terumo BCT, Inc. | Product code: LKN | Code info: Lot Code: Model Number: 61000 Primary DI Number: 05020583610002 SW Version: 12.1 GMDN: 16405 - Apheresis System Serial Numbers: See attached Consignee List",
+      "severity": "medium",
+      "read": false,
+      "action": "내용을 검토하고 자사 제품, 공급망, 등록 상태에 영향을 주는지 1차 스크리닝하세요.",
+      "impactPoints": [
+        "자사 IVD 또는 의료기기 제품군에 직접 적용되는 범위인지 확인",
+        "기술문서, PMS/PMCF, vigilance 또는 QMS 절차서 변경 필요성 검토",
+        "인증기관, 수입자, 대리인과 공유해야 하는 변경사항 선별"
+      ],
+      "analysisMode": "rules"
+    },
+    {
+      "id": "us-fda:100414",
+      "title": "Change Healthcare Radiology Solutions (CHRS), software versions: 11.9, 12.0-12.2, 12.2.2, 12.2.3, 12.3, 12.4.1, 14, 14.1, 14.2, 14.2.1, 14.2.2; SYSTEM, IMAGE PROCESSING, RADIOLOGICAL",
+      "sourceId": "us-fda",
+      "source": "FDA",
+      "authority": "U.S. Food and Drug Administration",
+      "region": "US",
+      "country": "US",
+      "type": "Guidance",
+      "date": "2026-11-18",
+      "link": "https://www.fda.gov/medical-devices/medical-device-recalls",
+      "summary": "FDA의 의료기기 규제 업데이트입니다. 자사 제품군과 업무 프로세스에 직접 적용되는 요구사항이 있는지 확인하세요.",
+      "rawSummary": "Potential for delayed or missed HL7 study status notifications during the spring-forward Daylight-Saving Time transition | Firm: CHANGE HEALTHCARE CANADA COMPANY | Product code: LLZ | Code info: Version 11.9, no UDI/DI; Version 12.0-12.2, NO UDI/DI; Version 12.2.2, UDI/DI 80010939020020120202; Version 12.2.3, UDI/DI 80010939020044120203; Version 12.3, UDI/DI 17540262020014120300; Version 12.4.1, UDI/DI 17540262030013120401; Version 14, UDI/DI 17540262030020140000; Version 14.1, UDI/DI 17540262030037140100; Version 14.2, UDI/DI 17540262030044140200; Version 14.2.1, UDI/DI 17540262030051140201; Version 14.2.2, UDI/DI 17540262030068140202.",
+      "severity": "medium",
+      "read": false,
+      "action": "내용을 검토하고 자사 제품, 공급망, 등록 상태에 영향을 주는지 1차 스크리닝하세요.",
+      "impactPoints": [
+        "자사 IVD 또는 의료기기 제품군에 직접 적용되는 범위인지 확인",
+        "기술문서, PMS/PMCF, vigilance 또는 QMS 절차서 변경 필요성 검토",
+        "인증기관, 수입자, 대리인과 공유해야 하는 변경사항 선별"
+      ],
+      "analysisMode": "rules"
+    },
+    {
       "id": "us-fda:100366",
       "title": "Monaco Medical charged-particle radiation therapy system, Radiation Treatment Planning System Software Version: 6.2.3.0, 6.2.3.1, 6.3.0.0",
       "sourceId": "us-fda",
@@ -295,6 +456,29 @@
       "link": "https://www.fda.gov/medical-devices/medical-device-recalls",
       "summary": "FDA의 의료기기 규제 업데이트입니다. 자사 제품군과 업무 프로세스에 직접 적용되는 요구사항이 있는지 확인하세요.",
       "rawSummary": "Treatment device may rotate beyond the intended angle and cause a collision with the patient. Issue may cause serious harm such as a crushing injury or bone fracture. In addition, issue may result in dosimetric error. | Firm: Elekta, Inc. | Product code: MUJ | Code info: Monaco 6.2 UDI-DI 07340201500064 Monaco 6.3 UDI-DI 07340201500118",
+      "severity": "medium",
+      "read": false,
+      "action": "내용을 검토하고 자사 제품, 공급망, 등록 상태에 영향을 주는지 1차 스크리닝하세요.",
+      "impactPoints": [
+        "자사 IVD 또는 의료기기 제품군에 직접 적용되는 범위인지 확인",
+        "기술문서, PMS/PMCF, vigilance 또는 QMS 절차서 변경 필요성 검토",
+        "인증기관, 수입자, 대리인과 공유해야 하는 변경사항 선별"
+      ],
+      "analysisMode": "rules"
+    },
+    {
+      "id": "us-fda:100419",
+      "title": "Cardiosave Rescue Intra-Aortic Balloon Pump. Model Number: 0998-00-0800-83.",
+      "sourceId": "us-fda",
+      "source": "FDA",
+      "authority": "U.S. Food and Drug Administration",
+      "region": "US",
+      "country": "US",
+      "type": "Guidance",
+      "date": "2026-11-17",
+      "link": "https://www.fda.gov/medical-devices/medical-device-recalls",
+      "summary": "FDA의 의료기기 규제 업데이트입니다. 자사 제품군과 업무 프로세스에 직접 적용되는 요구사항이 있는지 확인하세요.",
+      "rawSummary": "Potential to contain a Power Management Board (PMB) and/or Solenoid Control Board (SCB) with one or more capacitors installed with reversed polarity. | Firm: Datascope Corp. | Product code: DSP | Code info: Model Number: 0998-00-0800-83. UDI-DI: 10607567108407. Serial Numbers: CH217677I5, CA216331I2, CA226558D3, CA214918H2, CH250746B7.",
       "severity": "medium",
       "read": false,
       "action": "내용을 검토하고 자사 제품, 공급망, 등록 상태에 영향을 주는지 1차 스크리닝하세요.",
